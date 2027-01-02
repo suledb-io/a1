@@ -58,6 +58,15 @@
         eval("sayfa" + mevcut + ".style.display='block'");
       } sayfaCevir();
 
+      geriGit.addEventListener("click", () => {
+        if(mevcut > 1){mevcut--;}
+        sayfaCevir();
+      });
+      ileriGit.addEventListener("click", () => {
+        if(mevcut < 4){mevcut++;}
+        sayfaCevir();
+      });
+
       geriGit.style.left = "5px";
       geriGit.style.top = window.innerHeight - geriGit.getBoundingClientRect().height - 5 + "px";
       ileriGit.style.left = window.innerWidth - ileriGit.getBoundingClientRect().width - 5 + "px";
